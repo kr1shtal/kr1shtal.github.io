@@ -4,8 +4,27 @@
 }
 
 body {
+  font-family: "Montserrat", sans-serif;
+  font-size: 18px;
   text-align: center; 
   background-color: lightsteelblue;
+}
+
+img {
+  width: 300px;
+  height: 300px;
+  border-radius: 50%;
+  border: 2px solid black;
+}
+
+ul {
+  list-style-type: none; 
+}
+
+p, 
+ul {
+  margin-bottom: 2rem;
+  line-height: 1.6;
 }
 
 .home,
@@ -18,4 +37,9 @@ body {
   flex-direction: column;
   justify-content: center;
   align-items: center;
+}
+
+.about {
+  margin: 0 auto;
+  max-width: 60%;
 }
