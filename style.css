@@ -3,6 +3,10 @@
   padding: 0;
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
 body {
   font-family: "Montserrat", sans-serif;
   font-size: 18px;
@@ -27,6 +31,15 @@ ul {
   line-height: 1.6;
 }
 
+.progress {
+  position: fixed;
+  left: 0;
+  top: 0;
+  widows: 0%;
+  height: 2px;
+  background-color: black;
+}
+
 .home,
 .about,
 .skills,
@@ -42,4 +55,8 @@ ul {
 .about {
   margin: 0 auto;
   max-width: 60%;
+}
+
+::-webkit-scrollbar {
+  display: none;
 }
