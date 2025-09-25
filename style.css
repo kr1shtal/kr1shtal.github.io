@@ -40,6 +40,137 @@ ul {
   background-color: black;
 }
 
+.wrapper {
+  position: relative;
+  overflow-x: hidden;
+}
+
+.content {
+  transition: 0.5s;
+  position: relative;
+  z-index: 0;
+}
+
+.content_active {
+  transform: translateX(30%);
+}
+
+a {
+  text-decoration: none;
+  position: relative;
+}
+
+a:visited {
+  color: black;
+}
+
+.links {
+  margin: auto;
+  width: 30%;
+}
+
+.underscore a::before {
+  content: '';
+  bottom: 0;
+  right: 0;
+  position: absolute;
+  width: 100%;
+  height: 2px;
+  background-color: black;
+  transition: 0.2s;
+  transform: scaleX(0);
+}
+
+.underscore a:hover:before {
+  width: 100%;
+  transform: scaleX(1);
+}
+
+.menu-btn {
+  display: block;
+  width: 50px;
+  height: 50px;
+  background-color: #fff;
+  border-radius: 50%;
+  position: relative;
+}
+
+.menu-btn span,
+.menu-btn span::before,
+.menu-btn span::after {
+  position: absolute;
+  top: 50%; margin-top: -1px;
+  left: 50%; margin-left: -10px;
+  width: 20px;
+  height: 2px;
+  background-color: #222;
+}
+
+.menu-btn span::before,
+.menu-btn span::after {
+  content: '';
+  display: block;
+  transition: 0.3s;
+}
+
+.menu-btn span::before {
+  transform: translateY(-5px);
+}
+
+.menu-btn span::after {
+  transform: translateY(5px);
+}
+
+.menu-btn_active span {
+  height: 0;
+}
+
+.menu-btn_active span:before {
+  transform:rotate(45deg);
+}
+
+.menu-btn_active span:after {
+  transform: rotate(-45deg);
+}
+
+.menu {
+  position: fixed;
+  left: 0; top: 0;
+  z-index: 99;
+  width: 30%;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #fff;
+  transition: 0.5s;
+  transform: translateX(-100%);
+}
+
+.menu_active {
+  transform: translateX(0%);
+}
+
+.menu-list {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  height: 50%;
+  flex-direction: column;
+}
+
+.menu-list a {
+  text-decoration: none;
+  text-transform: uppercase;
+  font-weight: 900;
+}
+
+.menu-btn {
+  position: absolute;
+  right: -60px;
+  top: 10px;
+}
+
 .home,
 .about,
 .skills,

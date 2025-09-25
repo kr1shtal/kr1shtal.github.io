@@ -12,13 +12,26 @@
 </head>
 <body>
   <div class="progress"></div>
+  <div class="wrapper">
+    <div class="menu">
+      <a href="#" class="menu-btn"><span></span></a>
+      <nav class="menu-list links">
+        <p class="underscore"><a href="#home">Home</a></p>
+        <p class="underscore"><a href="#about">About</a></p>
+        <p class="underscore"><a href="#skills">Skills</a></p>
+        <p class="underscore"><a href="#projects">Projects</a></p>
+        <p class="underscore"><a href="#contacts">Contacts</a></p>
+      </nav>
+    </div>
+
+  </div>
   <div class="content">
-    <div class="home">
+    <div class="home" id="home">
       <img src="res/picture.jpg" alt="Me">
       <h1>👋 Hi there. I'm Ruslan Krishtal. Live in Ukraine</h1>
       <h1>Junior Python Fullstack Developer</h1>
     </div>
-    <div class="about">
+    <div class="about" id="about">
       <h1>About</h1>
       <h2>Intro</h2>
       <p>
@@ -47,7 +60,7 @@
       <p>I’m glad you visited my website, where you can get to know me and my work.</p>
       <p>Thank you for your time!</p>
     </div>
-    <div class="skills">
+    <div class="skills" id="skills">
       <h1>Skills</h1>
       <h2>Education</h2>
       <ul>
@@ -77,14 +90,15 @@
         <li>Problem solving</li>
       </ul>
     </div>
-    <div class="projects">
+    <div class="projects" id="projects">
       <h1>Projects</h1>
     </div>
-    <div class="contacts">
+    <div class="contacts" id="contacts">
       <h1>Contacts</h1>
       <p>Drop me a line</p>
     </div>
   </div>
+  <script type="text/javascript" src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
   <script src="script.js"></script>
 </body>
 </html>
